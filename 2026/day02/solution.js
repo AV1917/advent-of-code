@@ -37,4 +37,5 @@ function dayTwo(input) {
 
     return { total, totalLong };
 }
+
 console.log(dayTwo(input));
