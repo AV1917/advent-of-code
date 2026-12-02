@@ -1,9 +1,9 @@
 import fs from 'node:fs';
 
 const input = fs.readFileSync(`${import.meta.dirname}/input.txt`, 'utf8');
-const ids = input.trim().split('\r\n').map(Number);
 
-function dayOne(ids) {
+function dayOne(input) {
+    const ids = input.trim().split('\r\n').map(Number);
     const counts = new Map();
     for (const id of ids) {
         counts.set(id, (counts.get(id) ?? 0) + 1);
@@ -26,4 +26,4 @@ function dayOne(ids) {
     return { topResult, bottomResult }
 }
 
-console.log(dayOne(ids));
+console.log(dayOne(input));
