@@ -1,6 +1,4 @@
-import fs from 'node:fs';
-
-const input = fs.readFileSync(`${import.meta.dirname}/input.txt`, 'utf8');
+import { run } from '../../runner.js';
 
 function dayOne(input) {
     const ids = input.trim().split('\r\n').map(Number);
@@ -30,4 +28,4 @@ function dayOne(input) {
     return { topResult, bottomResult }
 }
 
-console.log(dayOne(input));
+run(dayOne, import.meta.dirname);

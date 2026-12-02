@@ -1,6 +1,4 @@
-import fs from 'node:fs';
-
-const input = fs.readFileSync(`${import.meta.dirname}/input.txt`, 'utf8');
+import { run } from '../../runner.js';
 
 function dayTwo(input) {
     const colours = ['R', 'O', 'Y', 'G', 'B', 'V'];
@@ -38,4 +36,4 @@ function dayTwo(input) {
     return { total, totalLong };
 }
 
-console.log(dayTwo(input));
+run(dayTwo, import.meta.dirname);
