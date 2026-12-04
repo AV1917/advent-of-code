@@ -9,7 +9,6 @@
 <p align="center">
   <a href="https://adventofcode.com/"><kbd>Advent of Code ↗</kbd></a>
 </p>
-<p align="center"><samp>JavaScript 🧠🪱</samp></p>
 
 <h3><samp>
   > <a href="https://adventofcode.com/2026">2026</a></samp>
