@@ -30,4 +30,14 @@
     <td><samp><a href="https://adventofcode.com/2026/day/3">Foggy Forest</a></samp></td>
     <td><samp><a href="./2026/day03/solution.js">&lt;/&gt;</a></samp></td>
   </tr>
+  <tr>
+    <td><samp><sub>04</sub></samp></td>
+    <td><samp><a href="https://adventofcode.com/2026/day/4">Perilous Pier</a></samp></td>
+    <td><samp><a href="./2026/day04/solution.js">&lt;/&gt;</a></samp></td>
+  </tr>
+  <tr>
+    <td><samp><sub>05</sub></samp></td>
+    <td><samp><a href="https://adventofcode.com/2026/day/5">Rhythmic Factory</a></samp></td>
+    <td><samp><a href="./2026/day05/solution.js">&lt;/&gt;</a></samp></td>
+  </tr>
 </table>
