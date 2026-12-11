@@ -40,4 +40,9 @@
     <td><samp><a href="https://adventofcode.com/2026/day/5">Rhythmic Factory</a></samp></td>
     <td><samp><a href="./2026/day05/solution.js">&lt;/&gt;</a></samp></td>
   </tr>
+  <tr>
+    <td><samp><sub>06</sub></samp></td>
+    <td><samp><a href="https://adventofcode.com/2026/day/6">Obscured Airfield</a></samp></td>
+    <td><samp><a href="./2026/day06/solution.js">&lt;/&gt;</a></samp></td>
+  </tr>
 </table>
